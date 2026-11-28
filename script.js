@@ -304,20 +304,3 @@
     setTimeout(() => { status.textContent = ''; }, 5000);
   });
 })();
-
-// 9. Modal Mừng Cưới
-(function initGiftModal() {
-  const modal = document.getElementById('giftModal');
-  const openBtn = document.getElementById('openGiftBtn');
-  const closeBtn = document.getElementById('closeGiftBtn');
-  const backdrop = document.getElementById('giftBackdrop');
-  if (!modal || !openBtn) return;
-
-  const close = () => { modal.hidden = true; };
-  openBtn.addEventListener('click', () => { modal.hidden = false; });
-  closeBtn.addEventListener('click', close);
-  backdrop.addEventListener('click', close);
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !modal.hidden) close();
-  });
-})();
